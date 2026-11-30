@@ -1,0 +1,11 @@
+{
+  "name": "Endsem Study Tracker",
+  "short_name": "Endsem Tracker",
+  "description": "Semester 1 end semester checklist and timetable",
+  "start_url": "./Endsem-Study-Tracker.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": []
+}
